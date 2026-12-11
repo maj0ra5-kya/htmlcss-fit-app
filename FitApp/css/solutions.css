@@ -69,3 +69,21 @@
     background: #1a252f;
     color: #3498db;
 }
+
+/* ===== ULTRA BONUS ===== */
+
+/* 10. Terza stat card gradiente blu-viola e testo bianco */
+.stats-grid:nth-child(3) {
+    background: linear-gradient(135deg, #3498db, #9b59b6);
+}
+
+.stats-grid:nth-child(3) .stat-number,
+.stats-grid:nth-child(3) .stat-label {
+    color: white;
+}
+
+
+/* 11. Fulmine */
+.exercise-item:nth-child(even) .exercise-name::before {
+    content: "⚡ ";
+}
