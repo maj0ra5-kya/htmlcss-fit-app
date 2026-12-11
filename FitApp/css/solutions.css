@@ -33,3 +33,27 @@
     box-shadow: 0 0 8px rgba(52, 152, 219, 0.6);
     outline: none;
 }
+
+/* 6. Bottone "Salva Obiettivi": si alza di 2px, cambia colore e ha un'ombra blu */
+.save-btn {
+    transition: 0.3s;
+}
+
+.save-btn:hover {
+    transform: translateY(-2px);
+    background: #4a5fd1;
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.6);
+}
+
+/* 7. "65%" in bianco dentro la barra, allineato a destra */
+.progress-fill::after {
+    content: "65%";
+    display: block;
+    text-align: right;
+    color: white;
+    font-size: 8px;
+    font-weight: bold;
+    line-height: 10px;
+    /* uguale all'altezza della barra = testo centrato in verticale */
+    padding-right: 5px;
+}
