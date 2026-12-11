@@ -1,0 +1,11 @@
+*
+
+/* 1. Hover sulle stat cards */
+.stats-grid {
+    transition: 0.3s;
+}
+
+.stats-grid:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
